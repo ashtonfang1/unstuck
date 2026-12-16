@@ -7,6 +7,13 @@ misconception, shows what changed, and asks a question instead of giving the ans
 
 Built for **ConstructEd 2026** (LeapOn), an online education hackathon (Dec 8–28, 2026).
 
+## Working rule
+- Work on one project at a time. Finish Unstuck before starting another project.
+- ALWAYS have 2 improve prompts. After you finish, tell yourself: "Make everything better." and run a broad pass over the whole project (features, edge cases, UX on desktop and mobile, copy, accessibility, performance, security, tests, docs, live app, video, and submission text). When that pass is finished, tell yourself: "Make everything better." again and run a second broad pass over everything, not only what the first pass touched. Fix every gap worth fixing, re-check it, and repeat until a pass finds nothing worth fixing.
+- Always aim for the highest quality. Download agent tools, skills, packages, or CLIs when they give a better result, and read the docs first.
+- For demo videos, use the best video and motion-graphics tools available (Remotion, OBS, FFmpeg MCP, and the repo's `docs/VIDEO_STACK.md`). Always upload to YouTube as Unlisted (never Public or Private) with "No, it's not made for kids". For best quality, prefer native 1440p or 4K, clean and normalize audio, and upload the master built by `npm run video:youtube`.
+- All repositories must be public, on GitHub and GitLab. Always make sure the demo video goes on GitHub too: link it in the GitHub README and attach the video file to a GitHub Release. Verify that both the repository and the video link open without a login.
+
 ## Repo layout
 - `src/engine/` - pure, framework-free logic shared by the browser and Node tests.
   - `rational.js` - exact fraction arithmetic.
