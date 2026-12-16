@@ -1,0 +1,197 @@
+{
+  "generatedAt": "2026-12-16T00:04:34.557Z",
+  "dataset": "eval/cases.json",
+  "engine": "Unstuck checker (exact rational equivalence + buggy-rule diagnosis)",
+  "total": 118,
+  "correct": 118,
+  "accuracy": 1,
+  "macroF1": 1,
+  "classes": 13,
+  "perClass": [
+    {
+      "code": "valid",
+      "label": "Accepted valid step",
+      "support": 20,
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "solved",
+      "label": "Solved (correct x isolated)",
+      "support": 15,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "move_term_sign",
+      "label": "A sign did not flip",
+      "support": 14,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "one_side_only",
+      "label": "Only one side changed",
+      "support": 12,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "wrong_inverse",
+      "label": "Wrong inverse operation",
+      "support": 12,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "forgot_divide",
+      "label": "Divided only part of the equation",
+      "support": 5,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "noop",
+      "label": "Same line again (no evidence)",
+      "support": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "not_equivalent",
+      "label": "Not equivalent yet",
+      "support": 9,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "distribute_partial",
+      "label": "A factor skipped a term",
+      "support": 12,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "distribute_sign",
+      "label": "A sign inside the parentheses",
+      "support": 5,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "combine_unlike",
+      "label": "Combining unlike terms",
+      "support": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "combine_like_error",
+      "label": "Like terms, arithmetic slip",
+      "support": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "code": "combine_dropped",
+      "label": "A term disappeared",
+      "support": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    }
+  ],
+  "confusion": {
+    "valid": {
+      "valid": 20
+    },
+    "solved": {
+      "solved": 15
+    },
+    "move_term_sign": {
+      "move_term_sign": 14
+    },
+    "one_side_only": {
+      "one_side_only": 12
+    },
+    "wrong_inverse": {
+      "wrong_inverse": 12
+    },
+    "forgot_divide": {
+      "forgot_divide": 5
+    },
+    "noop": {
+      "noop": 3
+    },
+    "not_equivalent": {
+      "not_equivalent": 9
+    },
+    "distribute_partial": {
+      "distribute_partial": 12
+    },
+    "distribute_sign": {
+      "distribute_sign": 5
+    },
+    "combine_unlike": {
+      "combine_unlike": 4
+    },
+    "combine_like_error": {
+      "combine_like_error": 4
+    },
+    "combine_dropped": {
+      "combine_dropped": 3
+    }
+  },
+  "mismatches": []
+}

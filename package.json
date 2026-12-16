@@ -1,0 +1,25 @@
+{
+  "name": "unstuck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unstuck: a Socratic algebra coach that finds the exact step where reasoning slipped and asks the next question instead of giving the answer.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000",
+    "test": "node --test tests/*.test.js",
+    "eval": "node scripts/eval.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/newsreader": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite": "^8.4.4"
+  }
+}
