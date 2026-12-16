@@ -2,7 +2,7 @@
 
 **The algebra coach that finds the step, not just the answer.**
 
-[Live app](https://unstuck-mdrm14.freebuff.site) · [Evaluation notes](docs/evaluation.md) · [MIT License](LICENSE)
+[Live app](https://unstuck-mdrm14.freebuff.site) · [Watch the 1440p demo](https://youtu.be/8DCYzw4JAH8) · [Evaluation notes](docs/evaluation.md) · [MIT License](LICENSE)
 
 ![Unstuck Workbench: a wrong algebra step diagnosed by the coach](https://unstuck-mdrm14.freebuff.site/screenshots/workbench-diagnosis.jpg)
 
