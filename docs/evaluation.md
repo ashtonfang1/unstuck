@@ -55,7 +55,7 @@ npm run eval
 - The run is deterministic: there is no model sampling and no network access.
 - The unit test `evaluation dataset is complete and stored results match it` fails if `eval-results.json` is stale relative to `cases.json`.
 
-## Results (run of 2026-12-15)
+## Results (latest harness run)
 
 | Metric | Value |
 | --- | --- |

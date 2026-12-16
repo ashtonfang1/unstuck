@@ -114,7 +114,7 @@ note + notebook                                    named misconception + whatCha
 
 - **Engine (`src/engine/`)**: pure ESM, no DOM. `rational.js` (exact fractions), `parser.js`, `checker.js`, `diagnose.js`, `curriculum.js` (concepts, problems, micro-lessons), `bkt.js`, `learner.js` (pure state updates plus `localStorage` helpers), `demo.js` and `classroom.js` (seeded simulations).
 - **UI (`src/components/`)**: React 19 with Vite, plain JavaScript, hand-written CSS, bundled Fontsource fonts (Fraunces, Manrope, Newsreader). A small error boundary keeps one view from blanking the app.
-- **State**: `localStorage` key `unstuck.learner.v1`. No cookies, no analytics, no network requests after load. The demo learner and the sample class are kept separate and labeled as simulated everywhere.
+- **State**: `localStorage` key `unstuck.learner.v1`. The app sets no cookies, sends no learner data, and makes no network requests of its own. The hosting platform adds a page-view analytics beacon, as most hosts do. The demo learner and the sample class are kept separate and labeled as simulated everywhere.
 - **Hosting**: static `dist/` plus a two-line Worker (`site/worker.js`) that serves assets through `env.ASSETS.fetch`. See [docs/deployment.md](docs/deployment.md).
 
 ### Project layout
@@ -128,7 +128,8 @@ eval/cases.json    118 labeled attempts with expected outcomes
 scripts/eval.js    evaluation harness
 tests/             engine and data-integrity tests (node --test)
 site/              static Worker used for deployment
-docs/              evaluation notes, deployment notes, screenshots
+docs/              evaluation notes and deployment notes
+public/            favicon and README screenshot images served by the live app
 ```
 
 ## Built for ConstructEd 2026

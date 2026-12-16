@@ -87,7 +87,7 @@ no accounts, no API keys, no student data leaving the device, and instant loadin
 - A judge can open the live app, enter a wrong step on problem 4, get the exact misconception
   and a Socratic question, recover, solve the problem, and see mastery change.
 - `npm test` passes; `npm run eval` reports high diagnosis accuracy on the labeled synthetic set.
-- The page loads with zero console errors and no network requests after load.
+- The page loads with zero console errors. App code makes no network requests after load; the hosting platform adds a page-view analytics beacon.
 - A teacher can read the top three misconceptions and assign practice in two clicks.
 
 ## What This Is NOT

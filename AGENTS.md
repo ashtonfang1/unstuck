@@ -18,7 +18,7 @@ Built for **ConstructEd 2026** (LeapOn), an online education hackathon (Dec 8–
   - `learner.js` - learner state updates (pure), serialization helpers.
   - `classroom.js` - deterministic demo classroom generator.
   - `demo.js` - deterministic demo learner.
-- `src/components/` - React views: Workbench, MasteryMap, Classroom, Evidence, Coach, Keypad.
+- `src/components/` - React views: Workbench, Mastery, Classroom, Evidence, CoachPanel, ErrorBoundary. The keypad lives inside Workbench.
 - `src/data/eval-results.json` - metrics written by `npm run eval`.
 - `src/styles/` - hand-written CSS (no CSS framework).
 - `tests/` - Node test runner suites for the engine.
@@ -27,7 +27,7 @@ Built for **ConstructEd 2026** (LeapOn), an online education hackathon (Dec 8–
 - `docs/` - evaluation notes and deployment notes.
 
 ## Tech stack
-- React 19 + Vite, plain JavaScript (ESM). No backend, no accounts, no network calls.
+- React 19 + Vite, plain JavaScript (ESM). No backend, no accounts, no API keys. App code makes no network requests.
 - BKT and the diagnosis engine run in the browser. State lives in `localStorage`.
 - Fonts are bundled with `@fontsource`: Fraunces (display), Manrope (UI), Newsreader (math).
 - Hosting: Freebuff Sites (static assets served by a Worker `env.ASSETS.fetch`).
@@ -53,12 +53,12 @@ Built for **ConstructEd 2026** (LeapOn), an online education hackathon (Dec 8–
 - Browser smoke test: `npm run build` must pass; `npm run dev` must serve the app on port 3000.
 
 ## Security & privacy
-- No analytics, no cookies, no external requests at runtime. Progress stays in this browser.
+- App code sets no cookies, sends no learner data, and makes no external requests. The hosting platform adds its own page-view analytics beacon. Progress stays in this browser.
 - Never put API keys, tokens, or personal data in the repo or in demo seed data.
 
 ## Domain constraints
 - Supported domain: linear equations in one variable with rational coefficients.
-- The coach must never reveal the full next line before a repair attempt. Hints are questions.
+- The coach must never reveal the full next line before a repair attempt. Hints are prompts and examples, never the next line.
 - Demo classroom data and the demo learner are simulated and must stay clearly labeled.
 - Only cite real sources. The NAEP statistic and VanLehn/Kulik & Fletcher effect sizes are in
   `docs/evaluation.md`.

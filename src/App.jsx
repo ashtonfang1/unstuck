@@ -32,7 +32,16 @@ const REPO_URL = 'https://github.com/ashtonfang1/unstuck';
 function readRoute() {
   if (typeof window === 'undefined') return 'workbench';
   const raw = window.location.hash.replace(/^#\/?/, '').split('?')[0];
-  return ROUTES.includes(raw) ? raw : 'workbench';
+  if (ROUTES.includes(raw)) return raw;
+  if (window.location.hash && window.location.hash !== '#/workbench') {
+    // Keep the URL and the rendered view in agreement for unknown hashes.
+    try {
+      window.history.replaceState(null, '', '#/workbench');
+    } catch {
+      // History can be blocked in some embedded contexts; the view still renders.
+    }
+  }
+  return 'workbench';
 }
 
 function makeWork(problemId) {
@@ -55,10 +64,9 @@ export default function App() {
   const [route, setRoute] = useState(readRoute);
   const [saved, setSaved] = useState(() => loadLearner());
   const [demo] = useState(() => createDemoLearner());
-  const [viewDemo, setViewDemo] = useState(() => {
-    const l = loadLearner();
-    return l.totalAttempts === 0 && l.sessions.length === 0;
-  });
+  const [viewDemo, setViewDemo] = useState(
+    () => saved.totalAttempts === 0 && saved.sessions.length === 0
+  );
   const [work, setWork] = useState(() => makeWork(PROBLEMS[0].id));
 
   useEffect(() => {
@@ -261,7 +269,7 @@ export default function App() {
       <footer className="site-footer">
         <div className="shell footer-inner">
           <p>
-            <strong>Unstuck</strong> · Built for ConstructEd 2026 · Runs fully in your browser. No accounts, no tracking.
+            <strong>Unstuck</strong> · Built for ConstructEd 2026 · Runs fully in your browser. No accounts. The app sends no learner data.
           </p>
           <p className="footer-links">
             <a href={REPO_URL} target="_blank" rel="noreferrer">Source on GitHub</a>

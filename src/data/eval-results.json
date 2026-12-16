@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:04:34.557Z",
+  "generatedAt": "2026-12-16T00:32:48.539Z",
   "dataset": "eval/cases.json",
   "engine": "Unstuck checker (exact rational equivalence + buggy-rule diagnosis)",
   "total": 118,

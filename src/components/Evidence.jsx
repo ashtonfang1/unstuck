@@ -185,7 +185,7 @@ export default function Evidence() {
             <li>No backend</li>
             <li>No accounts</li>
             <li>No API keys</li>
-            <li>No network calls after load</li>
+            <li>App code sends no learner data</li>
             <li>State in localStorage</li>
           </ul>
         </div>

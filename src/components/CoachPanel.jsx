@@ -83,7 +83,7 @@ function DiagnosisCoach({ feedback, onRevealHint }) {
           Try the step again in your notebook. These hints stay here while you work.
         </p>
       )}
-      <p className="coach-foot">Hints are questions, not the next line. Nothing here gives away the answer.</p>
+      <p className="coach-foot">Hints are prompts and examples, never the next line. Nothing here gives away the answer.</p>
     </section>
   );
 }
