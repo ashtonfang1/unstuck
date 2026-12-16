@@ -1,0 +1,29 @@
+name: Unpack source
+
+on:
+  push:
+    paths:
+      - ".github/workflows/unpack-source.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download and extract source archive
+        run: |
+          curl -fsSL "https://unstuck-mdrm14-preview.freebuff.site/source-drop/unstuck-src.tgz" -o /tmp/unstuck-src.tgz
+          tar -xzf /tmp/unstuck-src.tgz -C .
+          rm -f .github/workflows/unpack-source.yml
+
+      - name: Commit source files
+        run: |
+          git config user.name "Unstuck Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Add Unstuck application source, tests, and docs"
+          git push
